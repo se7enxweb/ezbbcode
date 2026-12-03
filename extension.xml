@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZBBCode</name>
-        <version>1.0.0</version>
+        <version>0.0.0.1</version>
+        <status>community</status>
         <copyright>Copyright text</copyright>
         <license>GNU General Public License v2</license> 
     </metadata>
